@@ -1,0 +1,6 @@
+path: /Users/bilalabdulhadi/Code/Python/FaceMaskDetect/data/dataset
+train: images/train
+val: images/val
+
+nc: 3
+names: ['id1', 'id2', 'mask']
